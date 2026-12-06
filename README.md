@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0540-single-element-in-a-sorted-array) |
+| [0561-array-partition](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0561-array-partition](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0561-array-partition) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0881-boats-to-save-people](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0316-remove-duplicate-letters) |
 | [0334-increasing-triplet-subsequence](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0334-increasing-triplet-subsequence) |
+| [0561-array-partition](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0561-array-partition) |
 | [0881-boats-to-save-people](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
 ## Longest Increasing Subsequence
 |  |
@@ -271,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0394-decode-string) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
