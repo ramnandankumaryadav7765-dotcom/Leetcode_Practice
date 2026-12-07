@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1046-last-stone-weight](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1046-last-stone-weight) |
+| [1051-height-checker](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1051-height-checker) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0881-boats-to-save-people](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1051-height-checker) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1051-height-checker) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -278,4 +281,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0561-array-partition) |
+| [1051-height-checker](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
