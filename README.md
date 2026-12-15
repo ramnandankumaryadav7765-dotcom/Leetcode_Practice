@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0319-bulb-switcher) |
 | [0633-sum-of-square-numbers](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0633-sum-of-square-numbers) |
+| [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -294,4 +295,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0561-array-partition](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1051-height-checker) |
+## Enumeration
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
+## Number Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
