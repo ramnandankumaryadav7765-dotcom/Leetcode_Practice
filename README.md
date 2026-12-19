@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0179-largest-number) |
+| [0204-count-primes](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0219-contains-duplicate-ii) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0319-bulb-switcher) |
 | [0633-sum-of-square-numbers](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0633-sum-of-square-numbers) |
@@ -302,11 +304,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2427-number-of-common-factors) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2413-smallest-even-multiple) |
@@ -318,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
 ## Euclidean Algorithm
 |  |
@@ -329,4 +334,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2427-number-of-common-factors) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
