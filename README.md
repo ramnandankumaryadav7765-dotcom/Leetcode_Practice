@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0319-bulb-switcher) |
 | [0633-sum-of-square-numbers](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0633-sum-of-square-numbers) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1492-the-kth-factor-of-n](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0287-find-the-duplicate-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Two Pointers
 |  |
 | ------- |
