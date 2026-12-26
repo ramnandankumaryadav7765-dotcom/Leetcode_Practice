@@ -1,19 +1,17 @@
 class Solution {
 public:
     double average(vector<int>& salary) {
-        int minimum = INT_MAX;
+        long long sum = 0;
         int maximum = INT_MIN;
-        long long total = 0;
+        int minimum = INT_MAX;
 
-        for(int i = 0 ; i< salary.size() ; i++){
-            minimum = min(minimum , salary[i]);
-            maximum = max(maximum , salary[i]);
-            total+=salary[i];
+        for (int i = 0; i < salary.size(); i++) {
+            sum += salary[i];
+            maximum = max(maximum, salary[i]);
+            minimum = min(minimum, salary[i]);
         }
 
-        total = total - minimum - maximum;
-        double ans = total/(salary.size()-2);
-
-        return ans;
+        sum = sum - maximum - minimum;
+        return (double)sum / (salary.size() - 2);
     }
 };
