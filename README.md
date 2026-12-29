@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0633-sum-of-square-numbers) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1492-the-kth-factor-of-n](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1492-the-kth-factor-of-n) |
+| [1518-water-bottles](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1518-water-bottles) |
 | [1952-three-divisors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2235-add-two-integers) |
@@ -350,4 +351,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/0204-count-primes) |
+## Simulation
+|  |
+| ------- |
+| [1518-water-bottles](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1518-water-bottles) |
 <!---LeetCode Topics End-->
