@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Sorting
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/2427-number-of-common-factors) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/ramnandankumaryadav7765-dotcom/Leetcode_Practice/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Bit Manipulation
 |  |
